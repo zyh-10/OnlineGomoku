@@ -19,21 +19,13 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="src\board.cpp" />
     <ClCompile Include="src\game.cpp" />
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\net.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="inc\board.h" />
-    <ClInclude Include="inc\game_config.h" />
+    <ClInclude Include="inc\game.h" />
     <ClInclude Include="inc\net.h" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="note\note.md">
-      <SubType>
-      </SubType>
-    </None>
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>

@@ -18,9 +18,6 @@
     <ClCompile Include="src\main.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="src\board.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
     <ClCompile Include="src\net.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
@@ -29,19 +26,11 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="inc\game_config.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
-    <ClInclude Include="inc\board.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
     <ClInclude Include="inc\net.h">
       <Filter>头文件</Filter>
     </ClInclude>
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="note\note.md">
-      <Filter>资源文件</Filter>
-    </None>
+    <ClInclude Include="inc\game.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
