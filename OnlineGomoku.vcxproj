@@ -19,12 +19,15 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="src\game.cpp" />
+    <ClCompile Include="src\chessboard.cpp" />
+    <ClCompile Include="src\gamecontroller.cpp" />
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\net.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="inc\chessboard.h" />
     <ClInclude Include="inc\game.h" />
+    <ClInclude Include="inc\gamecontroller.h" />
     <ClInclude Include="inc\net.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
@@ -79,7 +82,7 @@
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+  <PropertyGroup>
     <ExternalIncludePath>D:\02Projects\C++CourseProject\OnlineGomoku\inc;$(ExternalIncludePath)</ExternalIncludePath>
     <SourcePath>D:\02Projects\C++CourseProject\OnlineGomoku\src;$(SourcePath)</SourcePath>
   </PropertyGroup>

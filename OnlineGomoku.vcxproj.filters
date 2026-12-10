@@ -15,21 +15,30 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="src\chessboard.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gamecontroller.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
     <ClCompile Include="src\main.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
     <ClCompile Include="src\net.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="src\game.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="inc\net.h">
+    <ClInclude Include="inc\chessboard.h">
       <Filter>头文件</Filter>
     </ClInclude>
     <ClInclude Include="inc\game.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\gamecontroller.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\net.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>
